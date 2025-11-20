@@ -1,0 +1,1 @@
+# Stupidly-Simple-Average-Calculator
